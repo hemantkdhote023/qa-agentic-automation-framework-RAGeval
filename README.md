@@ -1,6 +1,6 @@
 # QA Agentic Automation & Evaluation Framework
 
-A hands-on teaching codebase built by a Principal SDET to onboard junior QA/SDET engineers onto **every technology used in production**: API automation, Playwright E2E, Python OOP frameworks, ML model validation, and — the centerpiece — a **Multi-Agent RAG system with an automated evaluation pipeline and CI quality gates**.
+A hands-on teaching codebase built by a Principal QA to get onto **every technology used in production**: API automation, Playwright E2E, Python OOP frameworks, ML model validation, and — the centerpiece — a **Multi-Agent RAG system with an automated evaluation pipeline and CI quality gates**.
 
 Clone it, run it, break it, read the code. Every module has teaching comments explaining *why* it's built the way it is, not just *what* it does.
 
